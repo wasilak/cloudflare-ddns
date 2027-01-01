@@ -14,7 +14,7 @@ require (
 	github.com/samber/slog-echo/v2 v2.2.0
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/viper v1.21.0
-	github.com/wasilak/loggergo v1.11.0
+	github.com/wasilak/loggergo v1.12.0
 	go.opentelemetry.io/contrib/instrumentation/github.com/labstack/echo/otelecho v0.71.0
 	gopkg.in/mail.v2 v2.3.1
 )
